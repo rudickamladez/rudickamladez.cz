@@ -1,28 +1,21 @@
 {{ define "main" }}
-<main class="o-main" id="main-content">
-    <header class="c-page-header c-bloglist__header">
-        <h1>{{ .Title | default "Blog" }}</h1>
-        {{- if .Content }}
-        <div class="c-bloglist__intro">{{ .Content }}</div>
-        {{- end }}
+<main id="main-content">
+    <header class="page-head">
+        <div class="container">
+            <h1 class="page-head__title">{{ .Title | default "Blog" }}</h1>
+            <p class="page-head__lead">{{ i18n "blogLead" }}</p>
+        </div>
     </header>
 
-    <div class="c-bloglist">
-        {{ $pages := where .Site.RegularPages "Type" "blog" }}
-        {{ range $pages.ByDate.Reverse }}
-        <article class="c-bloglist__item">
-            <div class="c-bloglist__metas">
-                {{ with .Params.author }}{{ . }} &bull; {{ end }}{{ .PublishDate.Format (i18n "dateFormat") }} &bull; {{ i18n "readingTime" .ReadingTime }}
+    <section class="section section--tight">
+        <div class="container">
+            <div class="cards cards--grid">
+                {{ $pages := where .Site.RegularPages "Type" "blog" }}
+                {{ range $pages.ByDate.Reverse }}
+                {{ partial "post-card" . }}
+                {{ end }}
             </div>
-            <h2 class="c-bloglist__heading">
-                <a href="{{ .RelPermalink }}" class="c-bloglist__headinglink">{{ .Title }}</a>
-            </h2>
-            <div class="c-bloglist__summary">
-                {{ .Summary }}
-            </div>
-            <a href="{{ .RelPermalink }}" class="c-bloglist__link">{{ i18n "readArticle" }} →</a>
-        </article>
-        {{ end }}
-    </div>
+        </div>
+    </section>
 </main>
 {{ end }}

@@ -1,0 +1,13 @@
+{{- /* Poster/thumbnail for a blog post card. Falls back to a branded block. */ -}}
+{{- $img := .Resources.GetMatch "**poster*" -}}
+{{- if not $img -}}
+    {{- range first 1 (.Resources.ByType "image") -}}{{- $img = . -}}{{- end -}}
+{{- end -}}
+{{- if $img -}}
+    {{- $thumb := $img.Fill "640x800 Top q80" -}}
+    <img class="card__img" src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="" loading="lazy">
+{{- else -}}
+    <div class="card__img card__img--fallback">
+        {{ partial "ornament-tulip" "ornament" }}
+    </div>
+{{- end -}}
