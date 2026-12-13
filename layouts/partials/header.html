@@ -1,15 +1,32 @@
-<header class="o-header">
-    <nav class="o-nav">
-        <ul class="o-nav__list">
-            {{- $currentPage := . -}}
-            {{ range .Site.Menus.main -}}
-            <li class="o-nav__item">
-                {{/*  <a class="o-nav__link {{ if $currentPage.IsMenuCurrent "main" . }}active{{ end }}" href="{{ .URL | absLangURL }}">  */}}
-                <a class="o-nav__link" href="{{ .URL | absLangURL }}">
-                    {{ .Name }}
-                </a>
-            </li>
-            {{- end }}
-        </ul>
-    </nav>
+<header class="site-header">
+    <div class="site-header__bar">
+        <a class="brand" href="{{ .Site.Home.RelPermalink }}">
+            {{ partial "ornament-tulip" "brand__mark ornament" }}
+            <span>{{ i18n "homeTitle" }}</span>
+        </a>
+
+        <nav class="nav" aria-label="{{ i18n "mainNavigation" }}">
+            <ul>
+                {{- $currentPage := . -}}
+                {{- $homeURL := .Site.Home.RelPermalink -}}
+                {{- range .Site.Menus.main -}}
+                {{- if ne .URL $homeURL -}}
+                {{- $isActive := strings.HasPrefix $currentPage.RelPermalink .URL -}}
+                <li>
+                    <a class="nav__link{{ if $isActive }} is-active{{ end }}" href="{{ .URL | absLangURL }}"{{ if $isActive }} aria-current="page"{{ end }}>{{ .Name }}</a>
+                </li>
+                {{- end -}}
+                {{- end -}}
+                {{- $translations := .Translations -}}
+                {{- if not .IsTranslated -}}
+                    {{- $translations = where .Site.Home.Translations "Language.Lang" "ne" .Language.Lang -}}
+                {{- end -}}
+                {{- range $translations -}}
+                <li>
+                    <a class="nav__lang" href="{{ .RelPermalink }}" lang="{{ .Language.Lang }}" aria-label="{{ .Language.LanguageName }}">{{ upper .Language.Lang }}</a>
+                </li>
+                {{- end -}}
+            </ul>
+        </nav>
+    </div>
 </header>

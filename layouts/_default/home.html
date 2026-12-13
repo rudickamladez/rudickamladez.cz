@@ -1,13 +1,94 @@
 {{ define "main" }}
-<main class="home">
-    <h1>{{ i18n "homeTitle" }}</h1>
-    <div class="description">
-        <p class="text-center">{{ i18n "homeDescription" }}</p>
-        {{ if lt (now) (time "2025-08-13T17:00:00+02:00") }}
-        <a href="./blog/quiz/2025-08-13/" class="button-link">
-            {{ i18n "quiz" }}
-        </a>
-        {{ end }}
+<main id="main-content">
+    <section class="hero">
+        {{ partial "ornament-tulip" "hero__ornament ornament" }}
+        <div class="hero__inner">
+            <p class="eyebrow eyebrow--light">{{ i18n "homeEyebrow" }}</p>
+            <h1 class="hero__title">
+                <span>Rudická</span>
+                <span class="hero__title-accent">mládež</span>
+            </h1>
+            <p class="hero__lead">{{ i18n "homeLead" }}</p>
+            <div class="hero__actions">
+                <a href="{{ "blog/" | relLangURL }}" class="btn btn--yellow">{{ i18n "homeCtaBlog" }} <span aria-hidden="true">→</span></a>
+                <a href="{{ "about/" | relLangURL }}" class="btn btn--outline-light">{{ i18n "homeCtaAbout" }}</a>
+            </div>
+        </div>
+    </section>
+
+    {{ $activities := slice "activityCinema" "activityForest" "activityFeast" "activityParties" "activityCulture" }}
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+            {{ range seq 2 }}
+            <div class="marquee__group">
+                {{ range $activities }}
+                <span>{{ i18n . }}</span>
+                {{ partial "ornament-sprig" "marquee__dot ornament" }}
+                {{ end }}
+            </div>
+            {{ end }}
+        </div>
     </div>
+
+    <section class="section">
+        <div class="container">
+            <header class="section__head">
+                <h2 class="section__title">{{ i18n "activitiesTitle" }}</h2>
+                <p class="section__lead">{{ i18n "activitiesLead" }}</p>
+            </header>
+
+            {{ $blog := "blog/" | relLangURL }}
+            <div class="bento">
+                <a class="tile tile--blue tile--wide" href="{{ $blog }}">
+                    <span class="tile__num">01</span>
+                    <h3 class="tile__title">{{ i18n "activityCinema" }}</h3>
+                    <p class="tile__text">{{ i18n "activityCinemaText" }}</p>
+                    <span class="tile__arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="tile tile--yellow" href="https://pohles.rudickamladez.cz" target="_blank" rel="noopener">
+                    <span class="tile__num">02</span>
+                    <h3 class="tile__title">{{ i18n "activityForest" }}</h3>
+                    <p class="tile__text">{{ i18n "activityForestText" }}</p>
+                    <span class="tile__arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="tile tile--photo" href="{{ $blog }}">
+                    <img src="/images/IMG_4726.jpg" alt="" loading="lazy">
+                    <span class="tile__num">03</span>
+                    <h3 class="tile__title">{{ i18n "activityFeast" }}</h3>
+                    <p class="tile__text">{{ i18n "activityFeastText" }}</p>
+                    <span class="tile__arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="tile tile--navy" href="{{ $blog }}">
+                    <span class="tile__num">04</span>
+                    <h3 class="tile__title">{{ i18n "activityParties" }}</h3>
+                    <p class="tile__text">{{ i18n "activityPartiesText" }}</p>
+                    <span class="tile__arrow" aria-hidden="true">↗</span>
+                </a>
+                <a class="tile tile--paper" href="{{ $blog }}">
+                    <span class="tile__num">05</span>
+                    <h3 class="tile__title">{{ i18n "activityCulture" }}</h3>
+                    <p class="tile__text">{{ i18n "activityCultureText" }}</p>
+                    <span class="tile__arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    {{ $posts := where .Site.RegularPages "Type" "blog" }}
+    {{ if gt (len $posts) 0 }}
+    <section class="section section--tight">
+        <div class="container">
+            <header class="section__head section__head--row">
+                <h2 class="section__title">{{ i18n "latestPosts" }}</h2>
+                <a class="link-arrow" href="{{ "blog/" | relLangURL }}">{{ i18n "allPosts" }} <span aria-hidden="true">→</span></a>
+            </header>
+            <div class="cards">
+                {{ range first 3 ($posts.ByDate.Reverse) }}
+                {{ partial "post-card" . }}
+                {{ end }}
+            </div>
+        </div>
+    </section>
+    {{ end }}
 </main>
 {{ end }}

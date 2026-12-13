@@ -1,0 +1,11 @@
+<article class="card">
+    <a class="card__link" href="{{ .RelPermalink }}">
+        <div class="card__media">
+            {{ partial "card-image" . }}
+        </div>
+        <div class="card__body">
+            <p class="card__meta">{{ .PublishDate.Format (i18n "dateFormat") }}</p>
+            <h3 class="card__title">{{ .Title }}</h3>
+        </div>
+    </a>
+</article>

@@ -1,3 +1,33 @@
-<footer class="o-footer">
-    &#169; Copyright {{ dateFormat "2006" now }} Rudická mládež, z.s.
+<footer class="site-footer">
+    <div class="container">
+        <div class="site-footer__grid">
+            <div>
+                <h2 class="site-footer__heading">{{ i18n "footerContact" }}</h2>
+                <ul>
+                    <li><a href="mailto:info@rudickamladez.cz">info@rudickamladez.cz</a></li>
+                    <li>Rudice 7, 679 06 Rudice</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__heading">{{ i18n "footerFollow" }}</h2>
+                <ul>
+                    <li><a href="https://www.facebook.com/rudickamladez.cz/" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/rudickamladez.cz/" target="_blank" rel="noopener">Instagram</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="site-footer__heading">{{ i18n "footerAssociation" }}</h2>
+                <ul>
+                    <li>{{ i18n "footerId" }}: 07834047</li>
+                    <li><a href="https://github.com/rudickamladez" target="_blank" rel="noopener">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="site-footer__wordmark" aria-hidden="true">
+            Rudická mládež{{ partial "ornament-tulip" "site-footer__mark ornament" }}
+        </p>
+
+        <p class="site-footer__copy">&#169; {{ dateFormat "2006" now }} Rudická mládež, z.s.</p>
+    </div>
 </footer>

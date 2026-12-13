@@ -1,8 +1,89 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Association from Rudice"
+
+[homeLead]
+other = "We bring culture to the whole village – from summer cinema and the fairytale forest to balls and the village feast."
+
 [homeDescription]
 other = "Association of citizens interested in the folk traditions of the village of Rudice, culture and local customs"
+
+[homeCtaBlog]
+other = "What's on"
+
+[homeCtaAbout]
+other = "About us"
+
+[activitiesTitle]
+other = "What we do"
+
+[activitiesLead]
+other = "Throughout the year we organize events in Rudice for kids, young people and families."
+
+[activityCinema]
+other = "Summer cinema"
+
+[activityCinemaText]
+other = "Open-air screenings in the orchard under the linden tree."
+
+[activityForest]
+other = "Fairytale forest"
+
+[activityForestText]
+other = "An autumn trail full of fairytale characters for kids and parents."
+
+[activityFeast]
+other = "Antonín feast"
+
+[activityFeastText]
+other = "Folk costumes, brass band and a parade through the village."
+
+[activityParties]
+other = "Balls & parties"
+
+[activityPartiesText]
+other = "A formal ball and a costume party."
+
+[activityCulture]
+other = "Quizzes & theatre"
+
+[activityCultureText]
+other = "Pub quiz, amateur theatre and other evenings."
+
+[latestPosts]
+other = "Latest"
+
+[allPosts]
+other = "All posts"
+
+[backToBlog]
+other = "Back to blog"
+
+[blogLead]
+other = "Invitations, news and looking back at our events."
+
+[footerContact]
+other = "Contact"
+
+[footerFollow]
+other = "Follow us"
+
+[footerAssociation]
+other = "Association"
+
+[footerId]
+other = "ID"
+
+[mainNavigation]
+other = "Main navigation"
+
+[skipToContent]
+other = "Skip to content"
+
+[dateFormat]
+other = "Jan 2, 2006"
 
 [wordCount]
 other = "This article has {{ .WordCount }} words."

@@ -1,8 +1,89 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Spolek z Rudice"
+
+[homeLead]
+other = "Děláme kulturu pro celou vesnici – od letního kina přes pohádkový les až po plesy a hody."
+
 [homeDescription]
 other = "Sdružení občanů zajímající se o lidové tradice obce Rudice, kulturu a místní zvyky"
+
+[homeCtaBlog]
+other = "Co chystáme"
+
+[homeCtaAbout]
+other = "Poznejte nás"
+
+[activitiesTitle]
+other = "Co děláme"
+
+[activitiesLead]
+other = "Během roku pořádáme v Rudici akce pro děti, mladé i celé rodiny."
+
+[activityCinema]
+other = "Rudické kino"
+
+[activityCinemaText]
+other = "Letní promítání pod širým nebem v Sadu pod Lipou."
+
+[activityForest]
+other = "Pohádkový les"
+
+[activityForestText]
+other = "Podzimní stezka plná pohádkových bytostí pro děti i rodiče."
+
+[activityFeast]
+other = "Antonínské hody"
+
+[activityFeastText]
+other = "Kroje, dechovka a průvod vesnicí. Tradice, kterou držíme."
+
+[activityParties]
+other = "Plesy a mejdany"
+
+[activityPartiesText]
+other = "Společenský ples i maškarní mejdan."
+
+[activityCulture]
+other = "Kvízy a divadlo"
+
+[activityCultureText]
+other = "Rudický kvíz, ochotnické divadlo a další večery."
+
+[latestPosts]
+other = "Nejnovější"
+
+[allPosts]
+other = "Všechny příspěvky"
+
+[backToBlog]
+other = "Zpět na blog"
+
+[blogLead]
+other = "Pozvánky, novinky a ohlédnutí za akcemi."
+
+[footerContact]
+other = "Kontakt"
+
+[footerFollow]
+other = "Sledujte nás"
+
+[footerAssociation]
+other = "Spolek"
+
+[footerId]
+other = "IČ"
+
+[mainNavigation]
+other = "Hlavní navigace"
+
+[skipToContent]
+other = "Přeskočit na obsah"
+
+[dateFormat]
+other = "2. 1. 2006"
 
 [readingTime]
 one = "minuta čtení"
