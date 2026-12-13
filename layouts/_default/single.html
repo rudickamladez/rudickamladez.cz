@@ -1,6 +1,10 @@
 {{ define "main" }}
-<main class="o-main">
-    <h1>{{ .Title }}</h1>
-    {{ .Content }}
+<main class="o-main" id="main-content">
+    <header class="c-page-header">
+        <h1>{{ .Title }}</h1>
+    </header>
+    <div class="c-prose">
+        {{ .Content }}
+    </div>
 </main>
 {{ end }}

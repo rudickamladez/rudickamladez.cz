@@ -1,13 +1,56 @@
 {{ define "main" }}
-<main class="home">
-    <h1>{{ i18n "homeTitle" }}</h1>
-    <div class="description">
-        <p class="text-center">{{ i18n "homeDescription" }}</p>
-        {{ if lt (now) (time "2025-08-13T17:00:00+02:00") }}
-        <a href="./blog/quiz/2025-08-13/" class="button-link">
-            {{ i18n "quiz" }}
-        </a>
-        {{ end }}
-    </div>
+<main class="home-page" id="main-content">
+    <section class="c-hero">
+        <div class="c-hero__ornament c-hero__ornament--left" aria-hidden="true">
+            {{ partial "ornament-tulip" "ornament ornament--hero" }}
+            {{ partial "ornament-sprig" "ornament ornament--hero-sprig" }}
+        </div>
+        <div class="c-hero__ornament c-hero__ornament--right" aria-hidden="true">
+            {{ partial "ornament-tulip" "ornament ornament--hero" }}
+            {{ partial "ornament-sprig" "ornament ornament--hero-sprig" }}
+        </div>
+
+        <div class="c-hero__inner">
+            <p class="c-hero__eyebrow">{{ i18n "homeEyebrow" }}</p>
+            <h1 class="c-hero__title">{{ i18n "homeTitle" }}</h1>
+            <p class="c-hero__description">{{ i18n "homeDescription" }}</p>
+
+            <ul class="c-hero__tags" aria-label="{{ i18n "homeTitle" }}">
+                <li>{{ i18n "activityCinema" }}</li>
+                <li>{{ i18n "activityForest" }}</li>
+                <li>{{ i18n "activityParties" }}</li>
+                <li>{{ i18n "activityCulture" }}</li>
+                <li>{{ i18n "activityFeast" }}</li>
+            </ul>
+
+            <div class="c-hero__actions">
+                <a href="{{ "blog/" | relLangURL }}" class="c-btn c-btn--primary">{{ i18n "homeCtaBlog" }}</a>
+                <a href="{{ "about/" | relLangURL }}" class="c-btn c-btn--ghost">{{ i18n "homeCtaAbout" }}</a>
+            </div>
+        </div>
+    </section>
+
+    {{ $posts := where .Site.RegularPages "Type" "blog" }}
+    {{ if gt (len $posts) 0 }}
+    <section class="c-home-posts" aria-labelledby="home-posts-title">
+        <div class="c-home-posts__header">
+            <h2 id="home-posts-title">{{ i18n "latestPosts" }}</h2>
+            <a class="c-home-posts__all" href="{{ "blog/" | relLangURL }}">{{ i18n "allPosts" }} →</a>
+        </div>
+
+        <div class="c-home-posts__grid">
+            {{ range first 3 ($posts.ByDate.Reverse) }}
+            <article class="c-card">
+                <p class="c-card__meta">{{ .PublishDate.Format (i18n "dateFormat") }}</p>
+                <h3 class="c-card__title">
+                    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                </h3>
+                <p class="c-card__summary">{{ .Summary | plainify | truncate 150 }}</p>
+                <a class="c-card__link" href="{{ .RelPermalink }}">{{ i18n "readArticle" }} →</a>
+            </article>
+            {{ end }}
+        </div>
+    </section>
+    {{ end }}
 </main>
 {{ end }}

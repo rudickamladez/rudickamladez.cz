@@ -1,6 +1,11 @@
-{{ define "main"}}
-<main class="notfound text-center">
-  <h1>{{ .Title }}</h1>
-  {{ .Content}}
+{{ define "main" }}
+<main class="notfound" id="main-content">
+    <div class="notfound__inner">
+        {{ partial "ornament-tulip" "ornament ornament--notfound" }}
+        <h1>{{ .Title }}</h1>
+        <div class="notfound__content">
+            {{ .Content }}
+        </div>
+    </div>
 </main>
 {{ end }}

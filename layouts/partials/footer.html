@@ -1,3 +1,17 @@
 <footer class="o-footer">
-    &#169; Copyright {{ dateFormat "2006" now }} Rudická mládež, z.s.
+    <div class="o-footer__inner">
+        <div class="o-footer__ornament" aria-hidden="true">
+            <span class="o-footer__rule"></span>
+            {{ partial "ornament-tulip" "ornament ornament--footer" }}
+            <span class="o-footer__rule"></span>
+        </div>
+
+        <ul class="o-footer__links">
+            <li><a href="https://www.facebook.com/rudickamladez.cz/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/rudickamladez.cz/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="mailto:info@rudickamladez.cz">info@rudickamladez.cz</a></li>
+        </ul>
+
+        <p class="o-footer__copy">&#169; {{ dateFormat "2006" now }} Rudická mládež, z.s.</p>
+    </div>
 </footer>

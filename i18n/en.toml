@@ -1,8 +1,50 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Village of Rudice · Cultural Association"
+
 [homeDescription]
 other = "Association of citizens interested in the folk traditions of the village of Rudice, culture and local customs"
+
+[activityCinema]
+other = "Summer Cinema"
+
+[activityForest]
+other = "Fairytale Forest"
+
+[activityParties]
+other = "Balls & Parties"
+
+[activityCulture]
+other = "Quizzes & Theatre"
+
+[activityFeast]
+other = "Antonín Feast"
+
+[homeCtaBlog]
+other = "News & Events"
+
+[homeCtaAbout]
+other = "About us"
+
+[latestPosts]
+other = "Latest from the blog"
+
+[allPosts]
+other = "All posts"
+
+[backToBlog]
+other = "Back to blog"
+
+[mainNavigation]
+other = "Main navigation"
+
+[skipToContent]
+other = "Skip to content"
+
+[dateFormat]
+other = "Jan 2, 2006"
 
 [wordCount]
 other = "This article has {{ .WordCount }} words."

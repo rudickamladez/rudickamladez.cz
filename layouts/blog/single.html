@@ -1,13 +1,16 @@
 {{ define "main" }}
-<main class="o-main">
-    <header class="c-blogpost__heading">
-        <h1>{{ .Title }}</h1>
-        <div class="c-blogpost__metas">
-            {{ .Params.author }} &bull; {{ .PublishDate.Format "2. 1. 2006" }} &bull; {{ i18n "readingTime" .ReadingTime }}
+<main class="o-main" id="main-content">
+    <a class="c-backlink" href="{{ "blog/" | relLangURL }}">← {{ i18n "backToBlog" }}</a>
+    <article class="c-blogpost">
+        <header class="c-page-header c-blogpost__heading">
+            <h1>{{ .Title }}</h1>
+            <div class="c-blogpost__metas">
+                {{ with .Params.author }}{{ . }} &bull; {{ end }}{{ .PublishDate.Format (i18n "dateFormat") }} &bull; {{ i18n "readingTime" .ReadingTime }}
+            </div>
+        </header>
+        <div class="c-prose c-blogpost__body">
+            {{ .Content }}
         </div>
-    </header>
-    <div class="c-blogpost">
-        {{ .Content }}
-    </div>
+    </article>
 </main>
 {{ end }}

@@ -1,8 +1,50 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Obec Rudice · Kulturní a společenský spolek"
+
 [homeDescription]
 other = "Sdružení občanů zajímající se o lidové tradice obce Rudice, kulturu a místní zvyky"
+
+[activityCinema]
+other = "Letní kino"
+
+[activityForest]
+other = "Pohádkový les"
+
+[activityParties]
+other = "Plesy a mejdany"
+
+[activityCulture]
+other = "Kvízy a divadlo"
+
+[activityFeast]
+other = "Antonínské hody"
+
+[homeCtaBlog]
+other = "Aktuality a akce"
+
+[homeCtaAbout]
+other = "O spolku"
+
+[latestPosts]
+other = "Nejnovější z blogu"
+
+[allPosts]
+other = "Všechny příspěvky"
+
+[backToBlog]
+other = "Zpět na blog"
+
+[mainNavigation]
+other = "Hlavní navigace"
+
+[skipToContent]
+other = "Přeskočit na obsah"
+
+[dateFormat]
+other = "2. 1. 2006"
 
 [readingTime]
 one = "minuta čtení"
