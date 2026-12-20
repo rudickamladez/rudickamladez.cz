@@ -597,7 +597,9 @@ a {
     }
 
     &--ornament {
-        padding-right: 4.5rem;
+        .bento-card__content {
+            padding-right: 4rem;
+        }
     }
 }
 
