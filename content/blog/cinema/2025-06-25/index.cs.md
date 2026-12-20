@@ -1,11 +1,11 @@
 ---
-title: Rudické kino ‒ Moře na dvoře
+title: Rudické kino – Moře na dvoře
 author: Lukáš Matuška
 publishDate: 2025-06-13T20:00:00+02:00
 ---
 
 Srdečně vás zveme na naši letošní druhou projekci, která opět proběhne v&nbsp;krásném prostředí [Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6).
-Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
+Nebojte, v&nbsp;případě lijáku promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
 Tentokrát jsme pro vás připravili film *Moře na dvoře*. 🌊🏠🎻
 
 <!--more-->
@@ -35,7 +35,7 @@ A&nbsp;tak nakonec dojde na mistrovské housle i&nbsp;tu pravou lásku na celý 
 
 ## Zpětná vazba
 
-Vaše názory a&nbsp;pocity nám můžete zasílat pomocí toho [formuláře](https://forms.gle/x2Aa51WE17773tqz9).
+Vaše názory a&nbsp;pocity nám můžete zasílat pomocí tohoto [formuláře](https://forms.gle/x2Aa51WE17773tqz9).
 
 Navrhněte svůj oblíbený film do našeho výběru prostřednictvím krátkého formuláře: 📝 \
 👉🏻 [Otevřít formulář](https://forms.gle/83aDkqcAj5nDmfj46)

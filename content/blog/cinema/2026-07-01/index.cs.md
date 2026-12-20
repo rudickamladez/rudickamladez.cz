@@ -1,5 +1,5 @@
 ---
-title: Rudické kino ‒ Dream Team
+title: Rudické kino – Dream Team
 author: Lukáš Matuška
 publishDate: 2026-06-20T20:00:00+02:00
 ---

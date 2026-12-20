@@ -1,5 +1,5 @@
 ---
-title: Rudické kino ‒ Bude i v roce 2025!
+title: Rudické kino – Bude i v roce 2025!
 author: Lukáš Matuška
 publishDate: 2025-05-11T16:30:00+02:00
 summary: S radostí oznamujeme, že i letos vás čekají večery pod širým nebem s dobrým filmem a ještě lepší atmosférou. 🌛

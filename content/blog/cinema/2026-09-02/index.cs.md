@@ -1,5 +1,5 @@
 ---
-title: Rudické kino ‒ 6 gramů
+title: Rudické kino – 6 gramů
 author: Lukáš Matuška
 publishDate: 2026-08-17T16:00:00+02:00
 ---

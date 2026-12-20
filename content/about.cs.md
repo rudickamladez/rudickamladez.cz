@@ -3,19 +3,19 @@ title: O nás
 ---
 
 Jsme sdružení občanů, kteří se zajímají o&nbsp;lidové tradice obce Rudice, okolní přírodu, kulturu a&nbsp;místní zvyky.
-Mimo jiné pořádáme Společenské plesy, Antonínské hody, [Pohádkové lesy](https://pohles.rudickamladez.cz) a&nbsp;Rudická kina.
+Mimo jiné pořádáme společenské plesy, Antonínské hody, [Pohádkové lesy](https://pohles.rudickamladez.cz) a&nbsp;Rudická kina.
 
 ## Vedení a organizace
 
-Nejvyšším orgánem spolku je Členská schůze.
-Statuárním orgánem je Předseda spolku, kterému pomáhá jmenovaný místopředseda.
+Nejvyšším orgánem spolku je členská schůze.
+Statutárním orgánem je předseda spolku, kterému pomáhá jmenovaný místopředseda.
 Předseda může také jmenovat pokladníka zodpovědného za finance.
-Vedení spolku je možné kontaktovat emailem na [vedeni@rudickamladez.cz](mailto:vedeni@rudickamladez.cz).
+Vedení spolku je možné kontaktovat e-mailem na [vedeni@rudickamladez.cz](mailto:vedeni@rudickamladez.cz).
 
 ### Předsedkyně
 
 Je statutárním orgánem RM, který jedná jménem spolku samostatně, zabezpečuje činnost spolku, zpravidla zastupuje spolek navenek a&nbsp;také vede.
-Koordinuje činnost spolku mezi Členskými schůzemi.
+Koordinuje činnost spolku mezi členskými schůzemi.
 Její funkční období je pětileté.
 
 Funkci vykonává Petra&nbsp;Matušková. \

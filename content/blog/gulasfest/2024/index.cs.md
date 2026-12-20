@@ -1,5 +1,5 @@
 ---
-title: Rudický gulášfest 2024 ‒ ZRUŠENO
+title: Rudický gulášfest 2024 – ZRUŠENO
 author: Lukáš Matuška
 publishDate: 2024-08-20T01:00:00+01:00
 ---
@@ -9,7 +9,7 @@ Kvůli opravdu nepříznivé předpovědi počasí a varování státu jsme byli
 Děkujeme za pochopení a doufáme, že se brzy uvidíme na jiné akci za lepších podmínek. 🌲🌞🌳
 
 ~~Máte rádi dobré jídlo a&nbsp;příjemnou atmosféru?~~
-~~Tak neváhejte a&nbsp;přijďte na Rudický gulášfest, který se koná 14. září 2024 v&nbsp; Sadu pod Lipou v&nbsp;Rudici!~~
+~~Tak neváhejte a&nbsp;přijďte na Rudický gulášfest, který se koná 14. září 2024 v&nbsp;Sadu pod Lipou v&nbsp;Rudici!~~
 
 ~~Tato událost je každoroční oslavou nejen pro milovníky výborného guláše, ale i&nbsp;pro ty, kteří si chtějí užít pohodový den plný zábavy. Ať už jste místní, nebo přijedete z dálky, věříme, že si tento den opravdu užijete!~~
 
@@ -28,10 +28,10 @@ Pokud máte otázky ohledně akce, nebo chcete vědět více, neváhejte nás ko
 
 ## Chci soutěžit
 
-~~Týmy přihlašujte a~~ případné dotazy posílejte na [gulasfest@rudickamladez.cz](mailto:gulasfest@rudickamladez.cz?subject=Přihláška%20‒%20Rudický%20gulášfest%202024)
+~~Týmy přihlašujte a~~ případné dotazy posílejte na [gulasfest@rudickamladez.cz](mailto:gulasfest@rudickamladez.cz?subject=Přihláška%20–%20Rudický%20gulášfest%202024)
 
 ## Zpětná vazba
 
-Vaše názory a&nbsp;pocity nám můžete zasílat pomocí toho [formuláře](https://forms.gle/MPK7on1awET3qTEm7).
+Vaše názory a&nbsp;pocity nám můžete zasílat pomocí tohoto [formuláře](https://forms.gle/MPK7on1awET3qTEm7).
 
 ![Plakát](images/poster.jpg)
