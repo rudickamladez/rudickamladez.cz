@@ -69,6 +69,18 @@ a {
 }
 
 // Accessibility
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 .skip-link {
     position: fixed;
     top: -100%;
@@ -1196,5 +1208,22 @@ a {
     .post-card:hover .post-card__image,
     .post-card:hover .post-card__arrow {
         transform: none;
+    }
+}
+
+@media (forced-colors: active) {
+    .nav-pill,
+    .nav-mobile,
+    .bento-card,
+    .post-card,
+    .btn,
+    .section-more {
+        border: 1px solid CanvasText;
+    }
+
+    .nav-link.is-active,
+    .nav-mobile__link.is-active,
+    .lang-switch__link.is-active {
+        border: 2px solid Highlight;
     }
 }

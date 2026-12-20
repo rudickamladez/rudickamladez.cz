@@ -1,23 +1,54 @@
+{{- $desc := "" -}}
+{{- if .IsHome -}}
+    {{- $desc = i18n "homeDescription" -}}
+{{- else if .Description -}}
+    {{- $desc = .Description -}}
+{{- else if .Summary -}}
+    {{- $desc = .Summary | plainify | truncate 160 -}}
+{{- else -}}
+    {{- $desc = i18n "homeDescription" -}}
+{{- end -}}
+
+{{- $pageTitle := cond .IsHome .Site.Title (printf "%s – %s" .Title .Site.Title) -}}
+
+{{- $ogImage := "/images/DSC_1924mm.jpg" | absURL -}}
+{{- with index (.Resources.ByType "image") 0 -}}
+    {{- $ogImage = .Permalink -}}
+{{- end -}}
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {{- if .IsHome }}
-        <meta name="description" content="{{ i18n "homeDescription" }}">
-    {{- else if .Description }}
-        <meta name="description" content="{{ .Description }}">
-    {{- else if .Summary }}
-        <meta name="description" content="{{ .Summary | plainify | truncate 160 }}">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="{{ $desc }}">
+    {{- if .Params.noindex }}
+    <meta name="robots" content="noindex, nofollow">
     {{- end }}
+
+    <link rel="canonical" href="{{ .Permalink }}">
+    {{- if .IsTranslated }}
+        <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+        {{- range .Translations }}
+        <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+        {{- end }}
+    {{- end }}
+
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+    <meta property="og:title" content="{{ $pageTitle }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:type" content="{{ if eq .Type "blog" }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:locale" content="{{ if eq .Site.Language.Lang "cs" }}cs_CZ{{ else }}en_US{{ end }}">
+    <meta property="og:image" content="{{ $ogImage }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ $pageTitle }}">
+    <meta name="twitter:description" content="{{ $desc }}">
+    <meta name="twitter:image" content="{{ $ogImage }}">
 
     {{ template "_internal/google_analytics.html" . }}
 
-    <title>
-        {{- if .IsHome }}
-            {{ .Site.Title }}
-        {{- else }}
-            {{ .Title }} &ndash; {{ .Site.Title }}
-        {{- end }}
-    </title>
+    <title>{{ $pageTitle }}</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,5 +59,4 @@
 
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <meta name="theme-color" content="#111111">
 </head>

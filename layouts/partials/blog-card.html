@@ -31,7 +31,7 @@
 
         <p class="post-card__summary">{{ .Summary | plainify | truncate 140 }}</p>
 
-        <a class="post-card__cta" href="{{ .RelPermalink }}">
+        <a class="post-card__cta" href="{{ .RelPermalink }}" aria-label="{{ i18n "readArticle" }}: {{ .Title }}">
             {{ i18n "readArticle" }}
             <span class="post-card__arrow" aria-hidden="true">&rarr;</span>
         </a>

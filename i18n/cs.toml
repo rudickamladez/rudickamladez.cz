@@ -8,7 +8,7 @@ other = "Spolek v Rudici · Moravský kras"
 other = "Spolek občanů pečující o lidové tradice, kulturu a sousedský život v Rudici."
 
 [heroCtaPrimary]
-other = "Nejnovější akce"
+other = "Z našeho blogu"
 
 [heroCtaSecondary]
 other = "O spolku"
@@ -38,13 +38,13 @@ other = "Nejsou to jen hody"
 other = "Celý rok připravujeme v Rudici kulturní, rodinné i tradiční akce – od letního kina přes Pohádkový les až po krojované Antonínské hody."
 
 [actCinemaTag]
-other = "Letní i zimní promítání"
+other = "Letní promítání"
 
 [actCinemaTitle]
 other = "Rudické kino"
 
 [actCinemaDesc]
-other = "Filmové večery pod širým nebem v Sadu pod Lipou i pod střechou v Dělňáku – s občerstvením a sousedskou atmosférou."
+other = "Filmové večery pod širým nebem v Sadu pod Lipou – s občerstvením a sousedskou atmosférou."
 
 [actForestTag]
 other = "Pro rodiny s dětmi"
@@ -53,7 +53,7 @@ other = "Pro rodiny s dětmi"
 other = "Pohádkový les"
 
 [actForestDesc]
-other = "Putování rudickými lesy plné pohádkových bytostí, úkolů a radosti pro malé i velké návštěvníky."
+other = "Putování rudickými lesy plné pohádkových bytostí a radosti pro malé i velké návštěvníky."
 
 [actForestCta]
 other = "Web Pohádkového lesa"
@@ -65,7 +65,7 @@ other = "Krojovaná tradice"
 other = "Antonínské hody"
 
 [actHodyDesc]
-other = "Červnové hody s ručně vyšívanými kroji, průvodem obcí, dechovou hudbou a večerní zábavou."
+other = "Červnové hody v lidových krojích s průvodem obcí, dechovou hudbou a večerní zábavou."
 
 [actBallsTag]
 other = "Hudba a tanec"
@@ -74,16 +74,16 @@ other = "Hudba a tanec"
 other = "Plesy a mejdany"
 
 [actBallsDesc]
-other = "Společenské plesy, maškarní mejdany a večery v Dělnickém domě, kde se potkávají všechny generace."
+other = "Společenské plesy a maškarní mejdany, kde se potkávají všechny generace."
 
 [actQuizTag]
-other = "Kultura a komunita"
+other = "Komunita"
 
 [actQuizTitle]
-other = "Kvízy a divadlo"
+other = "Kvízy a obecní akce"
 
 [actQuizDesc]
-other = "Hospodské kvízy, hostování ochotnických divadel, Gulášfest a další příležitosti, jak se v obci potkat."
+other = "Hospodské kvízy, Gulášfest a pomoc při obecních akcích – pravidelně například vystupujeme na Josefském koštování."
 
 [latestEyebrow]
 other = "Z našeho blogu"

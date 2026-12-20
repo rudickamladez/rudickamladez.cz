@@ -8,7 +8,7 @@ other = "Community Association · Rudice, Moravian Karst"
 other = "A local association caring for folk traditions, culture, and community life in the village of Rudice."
 
 [heroCtaPrimary]
-other = "Latest events"
+other = "From our blog"
 
 [heroCtaSecondary]
 other = "About us"
@@ -38,13 +38,13 @@ other = "More than just the feast"
 other = "Throughout the year we organize cultural, family, and traditional events in Rudice – from open-air cinema and the Fairytale Forest to the traditional St. Anthony's Feast."
 
 [actCinemaTag]
-other = "Open-air & indoor"
+other = "Open-air cinema"
 
 [actCinemaTitle]
 other = "Rudice Cinema"
 
 [actCinemaDesc]
-other = "Film nights under the stars in Sad pod Lipou and indoors at the community hall, with refreshments and great company."
+other = "Summer film nights under the stars in Sad pod Lipou, with refreshments and great company."
 
 [actForestTag]
 other = "For families"
@@ -53,7 +53,7 @@ other = "For families"
 other = "Fairytale Forest"
 
 [actForestDesc]
-other = "A magical walk through the Rudice woods full of fairytale characters, playful challenges, and fun for children and parents alike."
+other = "A magical walk through the Rudice woods full of fairytale characters and fun for children and parents alike."
 
 [actForestCta]
 other = "Visit Fairytale Forest"
@@ -65,7 +65,7 @@ other = "Folk tradition"
 other = "St. Anthony's Feast"
 
 [actHodyDesc]
-other = "Our June feast celebrating hand-embroidered folk costumes, a village parade, brass music, and dancing."
+other = "Our June feast in traditional folk costumes with a village parade, brass music, and evening dancing."
 
 [actBallsTag]
 other = "Music & dance"
@@ -74,16 +74,16 @@ other = "Music & dance"
 other = "Balls & Parties"
 
 [actBallsDesc]
-other = "Social balls, masquerade parties, and lively nights at Dělnický dům bringing all generations together."
+other = "Social balls and masquerade parties bringing all generations together."
 
 [actQuizTag]
-other = "Culture & community"
+other = "Community"
 
 [actQuizTitle]
-other = "Quizzes & Theatre"
+other = "Quizzes & Village Events"
 
 [actQuizDesc]
-other = "Pub quizzes, amateur theatre evenings, Goulash Fest, and neighborhood gatherings all year round."
+other = "Pub quizzes, Goulash Fest, and helping with village events – including our regular performances at Josefské koštování."
 
 [latestEyebrow]
 other = "From our blog"

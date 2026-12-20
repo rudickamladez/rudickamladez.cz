@@ -41,6 +41,8 @@
                     <a class="lang-switch__link{{ if eq $lang $currentLang }} is-active{{ end }}"
                        href="{{ $targetURL }}"
                        lang="{{ $lang }}"
+                       hreflang="{{ $lang }}"
+                       aria-label="{{ .LanguageName }}"
                        {{ if eq $lang $currentLang }}aria-current="true"{{ end }}>
                         {{ upper $lang }}
                     </a>

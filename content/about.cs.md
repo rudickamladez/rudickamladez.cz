@@ -8,9 +8,9 @@ Mimo jiné pořádáme Společenské plesy, Antonínské hody, [Pohádkové lesy
 ## Vedení a organizace
 
 Nejvyšším orgánem spolku je Členská schůze.
-Statuárním orgánem je Předseda spolku, kterému pomáhá jmenovaný místopředseda.
+Statutárním orgánem je Předseda spolku, kterému pomáhá jmenovaný místopředseda.
 Předseda může také jmenovat pokladníka zodpovědného za finance.
-Vedení spolku je možné kontaktovat emailem na [vedeni@rudickamladez.cz](mailto:vedeni@rudickamladez.cz).
+Vedení spolku je možné kontaktovat e-mailem na [vedeni@rudickamladez.cz](mailto:vedeni@rudickamladez.cz).
 
 ### Předsedkyně
 
