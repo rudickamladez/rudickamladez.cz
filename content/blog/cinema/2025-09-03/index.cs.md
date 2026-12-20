@@ -1,11 +1,11 @@
 ---
-title: Rudické kino ‒ Pod parou
+title: Rudické kino – Pod parou
 author: Lukáš Matuška
 publishDate: 2025-08-22T20:00:00+02:00
 ---
 
 Srdečně vás zveme na naši letošní třetí projekci, která opět proběhne v&nbsp;krásném prostředí [Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6).
-Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
+Nebojte, v&nbsp;případě lijáku promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
 Tentokrát jsme pro vás připravili film *Pod parou*. 🍷🥃🍻
 
 <!--more-->
@@ -28,7 +28,7 @@ Tvůrci ale učinili několik zásadních změn, především změnili hlavní �
 
 ## Zpětná vazba
 
-Vaše názory a&nbsp;pocity nám můžete zasílat pomocí toho [formuláře](https://forms.gle/N9mm1hwZkBXn8iMA8).
+Vaše názory a&nbsp;pocity nám můžete zasílat pomocí tohoto [formuláře](https://forms.gle/N9mm1hwZkBXn8iMA8).
 
 Navrhněte svůj oblíbený film do našeho výběru prostřednictvím krátkého formuláře: 📝 \
 👉🏻 [Otevřít formulář](https://forms.gle/83aDkqcAj5nDmfj46)

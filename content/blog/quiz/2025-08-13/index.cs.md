@@ -1,5 +1,5 @@
 ---
-title: Rudický kvíz ‒ hrajeme před filmem Džob!
+title: Rudický kvíz – hrajeme před filmem Džob!
 author: Lukáš Matuška
 publishDate: 2025-07-16T20:00:00+02:00
 ---
@@ -12,12 +12,12 @@ Ještě než na plátně poběží film **Džob**, připravili jsme pro vás **p
 Kvíz proběhne v&nbsp;pohodové atmosféře v&nbsp;[Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6) a&nbsp;je ideální příležitostí otestovat si své znalosti z&nbsp;různých oblastí a&nbsp;u&nbsp;toho se pobavit s&nbsp;přáteli.
 
 🕒 **Začínáme v&nbsp;19:00**  
-🎥 Film následuje po&nbsp;kvízu ‒ přibližně ve&nbsp;20:30
+🎥 Film následuje po&nbsp;kvízu – přibližně ve&nbsp;20:30
 
 ## Jak to bude probíhat? 🧐
 
 - Hrajeme v&nbsp;**týmech o&nbsp;2–6 lidech**.
-- Přihlášení je nutné předem&thinsp;‒&thinsp;stačí vyplnit [formulář](https://forms.gle/BbbECbQsECM3AZ6Q7).
+- Přihlášení je nutné předem – stačí vyplnit [formulář](https://forms.gle/BbbECbQsECM3AZ6Q7).
 - Pro vítězný tým bude připravená **odměna**. 🎁
 
 ## A&nbsp;co dál?

@@ -5,7 +5,7 @@ title: Kontakt
 Kontaktovat nás můžete [e-mailem](mailto:info@rudickamladez.cz), na [Facebooku](https://www.facebook.com/rudickamladez.cz/), či [Instagramu](https://www.instagram.com/rudickamladez.cz/).
 \
 \
-Rudická mládež, z.s.\
+Rudická mládež, z.&nbsp;s.\
 Rudice 7\
 679 06 Rudice\
 \

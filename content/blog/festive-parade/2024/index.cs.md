@@ -10,7 +10,7 @@ seo:
   type: website
 ---
 
-Za jisté jste už někdy přemýšleli, kudy vede náš sobotní krojovaný hodový průvod, v&nbsp;tomto článku se to dozvíte!
+Zajisté jste už někdy přemýšleli, kudy vede náš sobotní krojovaný hodový průvod – v&nbsp;tomto článku se to dozvíte!
 
 <!--more-->
 

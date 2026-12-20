@@ -35,7 +35,7 @@ Tým **Rudické mládeže, z.&nbsp;s.** se na&nbsp;vás těší!
 
 🗓 **Kdy:** sobota 18.&nbsp;října&nbsp;2025 \
 📍 **Kde:** Sad pod&nbsp;Lipou, Rudice \
-⏰ **Vstupy:** 14:00&nbsp;–&nbsp;17:00 \
+⏰ **Vstupy:** 14:00–17:00 \
 🎟 **Registrace:** [pohles.rudickamladez.cz](https://pohles.rudickamladez.cz) \
 🔥 **V&nbsp;cíli:** oheň, buřty, gril i&nbsp;kiosek
 
