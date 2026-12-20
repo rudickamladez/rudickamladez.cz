@@ -646,9 +646,7 @@ a {
 }
 
 .bento-card__link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.3rem;
+    display: inline-block;
     margin-top: 1rem;
     font-size: 0.9rem;
     font-weight: 600;
