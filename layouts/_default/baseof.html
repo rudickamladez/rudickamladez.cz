@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.LanguageCode }}">
-{{ partial "head" . }}
+{{ partial "head.html" . }}
 
-<body>
-    {{ partial "header" . }}
+<body class="{{ if .IsHome }}is-home{{ else }}is-page{{ end }}">
+    <a class="skip-link" href="#main-content">{{ i18n "skipToContent" }}</a>
+    {{ partial "header.html" . }}
     {{ block "main" . }}{{ end }}
-    {{ partial "footer" . }}
+    {{ partial "footer.html" . }}
 </body>
 
 </html>

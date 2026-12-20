@@ -1,18 +1,136 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Spolek v Rudici · Moravský kras"
+
 [homeDescription]
-other = "Sdružení občanů zajímající se o lidové tradice obce Rudice, kulturu a místní zvyky"
+other = "Spolek občanů pečující o lidové tradice, kulturu a sousedský život v Rudici."
+
+[heroCtaPrimary]
+other = "Nejnovější akce"
+
+[heroCtaSecondary]
+other = "O spolku"
+
+[skipToContent]
+other = "Přeskočit na obsah"
+
+[navMainLabel]
+other = "Hlavní navigace"
+
+[navMenuOpen]
+other = "Otevřít menu"
+
+[navMenuClose]
+other = "Zavřít menu"
+
+[langSwitchLabel]
+other = "Přepnout jazyk"
+
+[activitiesEyebrow]
+other = "Co děláme"
+
+[activitiesTitle]
+other = "Nejsou to jen hody"
+
+[activitiesLead]
+other = "Celý rok připravujeme v Rudici kulturní, rodinné i tradiční akce – od letního kina přes Pohádkový les až po krojované Antonínské hody."
+
+[actCinemaTag]
+other = "Letní i zimní promítání"
+
+[actCinemaTitle]
+other = "Rudické kino"
+
+[actCinemaDesc]
+other = "Filmové večery pod širým nebem v Sadu pod Lipou i pod střechou v Dělňáku – s občerstvením a sousedskou atmosférou."
+
+[actForestTag]
+other = "Pro rodiny s dětmi"
+
+[actForestTitle]
+other = "Pohádkový les"
+
+[actForestDesc]
+other = "Putování rudickými lesy plné pohádkových bytostí, úkolů a radosti pro malé i velké návštěvníky."
+
+[actForestCta]
+other = "Web Pohádkového lesa"
+
+[actHodyTag]
+other = "Krojovaná tradice"
+
+[actHodyTitle]
+other = "Antonínské hody"
+
+[actHodyDesc]
+other = "Červnové hody s ručně vyšívanými kroji, průvodem obcí, dechovou hudbou a večerní zábavou."
+
+[actBallsTag]
+other = "Hudba a tanec"
+
+[actBallsTitle]
+other = "Plesy a mejdany"
+
+[actBallsDesc]
+other = "Společenské plesy, maškarní mejdany a večery v Dělnickém domě, kde se potkávají všechny generace."
+
+[actQuizTag]
+other = "Kultura a komunita"
+
+[actQuizTitle]
+other = "Kvízy a divadlo"
+
+[actQuizDesc]
+other = "Hospodské kvízy, hostování ochotnických divadel, Gulášfest a další příležitosti, jak se v obci potkat."
+
+[latestEyebrow]
+other = "Z našeho blogu"
+
+[latestTitle]
+other = "Aktuální dění a pozvánky"
+
+[latestAllLink]
+other = "Všechny články"
 
 [readingTime]
-one = "minuta čtení"
-other = "{{.Count}} minut{{ if and (ge .Count 2) (lt .Count 5) }}y{{ end }} čtení"
+one = "1 minuta čtení"
+few = "{{ .Count }} minuty čtení"
+other = "{{ .Count }} minut čtení"
 
 [readArticle]
 other = "Číst článek"
 
+[backToBlog]
+other = "Zpět na blog"
+
+[blogTitle]
+other = "Blog"
+
+[blogLead]
+other = "Pozvánky na chystané akce, reportáže a novinky z našeho spolku."
+
+[footerContactHeading]
+other = "Kontakt"
+
+[footerNavHeading]
+other = "Navigace"
+
+[footerFollowHeading]
+other = "Sledujte nás"
+
+[footerAddress]
+other = "Rudice 7, 679 06 Rudice"
+
+[footerIdLabel]
+other = "IČ"
+
+[footerCopyright]
+other = "Rudická mládež, z. s."
+
 [festiveParade]
-other = "Hodový průvod 🗺️"
+other = "Hodový průvod"
 
 [quiz]
 other = "Rudický kvíz"

@@ -1,0 +1,39 @@
+{{- $images := .Resources.ByType "image" -}}
+{{- $poster := index $images 0 -}}
+<article class="post-card">
+    <a class="post-card__media-link" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+        {{- if $poster -}}
+            {{- $thumb := $poster.Fill "760x480 Smart q82" -}}
+            <img class="post-card__image"
+                 src="{{ $thumb.RelPermalink }}"
+                 alt=""
+                 width="{{ $thumb.Width }}"
+                 height="{{ $thumb.Height }}"
+                 loading="lazy"
+                 decoding="async">
+        {{- else -}}
+            <div class="post-card__placeholder">
+                <img src="/images/ornaments/flower-small.svg" alt="" width="32" height="62" loading="lazy">
+            </div>
+        {{- end -}}
+    </a>
+
+    <div class="post-card__body">
+        <div class="post-card__meta">
+            <time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "2. 1. 2006" }}</time>
+            <span aria-hidden="true">&middot;</span>
+            <span>{{ i18n "readingTime" .ReadingTime }}</span>
+        </div>
+
+        <h3 class="post-card__title">
+            <a class="post-card__title-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </h3>
+
+        <p class="post-card__summary">{{ .Summary | plainify | truncate 140 }}</p>
+
+        <a class="post-card__cta" href="{{ .RelPermalink }}">
+            {{ i18n "readArticle" }}
+            <span class="post-card__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+    </div>
+</article>

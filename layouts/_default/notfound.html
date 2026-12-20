@@ -1,6 +1,12 @@
-{{ define "main"}}
-<main class="notfound text-center">
-  <h1>{{ .Title }}</h1>
-  {{ .Content}}
+{{ define "main" }}
+<main id="main-content" class="notfound-page">
+    <div class="notfound__scrim" aria-hidden="true"></div>
+    <div class="container container--narrow notfound__content">
+        <p class="hero__eyebrow">404</p>
+        <h1 class="notfound__title">{{ .Title }}</h1>
+        <div class="notfound__body">
+            {{ .Content }}
+        </div>
+    </div>
 </main>
 {{ end }}

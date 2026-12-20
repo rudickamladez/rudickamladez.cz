@@ -1,21 +1,138 @@
 [homeTitle]
 other = "Rudická mládež"
 
+[homeEyebrow]
+other = "Community Association · Rudice, Moravian Karst"
+
 [homeDescription]
-other = "Association of citizens interested in the folk traditions of the village of Rudice, culture and local customs"
+other = "A local association caring for folk traditions, culture, and community life in the village of Rudice."
+
+[heroCtaPrimary]
+other = "Latest events"
+
+[heroCtaSecondary]
+other = "About us"
+
+[skipToContent]
+other = "Skip to content"
+
+[navMainLabel]
+other = "Main navigation"
+
+[navMenuOpen]
+other = "Open menu"
+
+[navMenuClose]
+other = "Close menu"
+
+[langSwitchLabel]
+other = "Switch language"
+
+[activitiesEyebrow]
+other = "What we do"
+
+[activitiesTitle]
+other = "More than just the feast"
+
+[activitiesLead]
+other = "Throughout the year we organize cultural, family, and traditional events in Rudice – from open-air cinema and the Fairytale Forest to the traditional St. Anthony's Feast."
+
+[actCinemaTag]
+other = "Open-air & indoor"
+
+[actCinemaTitle]
+other = "Rudice Cinema"
+
+[actCinemaDesc]
+other = "Film nights under the stars in Sad pod Lipou and indoors at the community hall, with refreshments and great company."
+
+[actForestTag]
+other = "For families"
+
+[actForestTitle]
+other = "Fairytale Forest"
+
+[actForestDesc]
+other = "A magical walk through the Rudice woods full of fairytale characters, playful challenges, and fun for children and parents alike."
+
+[actForestCta]
+other = "Visit Fairytale Forest"
+
+[actHodyTag]
+other = "Folk tradition"
+
+[actHodyTitle]
+other = "St. Anthony's Feast"
+
+[actHodyDesc]
+other = "Our June feast celebrating hand-embroidered folk costumes, a village parade, brass music, and dancing."
+
+[actBallsTag]
+other = "Music & dance"
+
+[actBallsTitle]
+other = "Balls & Parties"
+
+[actBallsDesc]
+other = "Social balls, masquerade parties, and lively nights at Dělnický dům bringing all generations together."
+
+[actQuizTag]
+other = "Culture & community"
+
+[actQuizTitle]
+other = "Quizzes & Theatre"
+
+[actQuizDesc]
+other = "Pub quizzes, amateur theatre evenings, Goulash Fest, and neighborhood gatherings all year round."
+
+[latestEyebrow]
+other = "From our blog"
+
+[latestTitle]
+other = "Latest news & invitations"
+
+[latestAllLink]
+other = "All articles"
 
 [wordCount]
 other = "This article has {{ .WordCount }} words."
 
 [readingTime]
-one = "One minute to read"
-other = "{{.Count}} minutes to read"
+one = "1 min read"
+other = "{{ .Count }} min read"
 
 [readArticle]
 other = "Read article"
 
+[backToBlog]
+other = "Back to blog"
+
+[blogTitle]
+other = "Blog"
+
+[blogLead]
+other = "Event invitations, recaps, and updates from our association."
+
+[footerContactHeading]
+other = "Contact"
+
+[footerNavHeading]
+other = "Navigation"
+
+[footerFollowHeading]
+other = "Follow us"
+
+[footerAddress]
+other = "Rudice 7, 679 06 Rudice, Czechia"
+
+[footerIdLabel]
+other = "ID"
+
+[footerCopyright]
+other = "Rudická mládež, z. s."
+
 [festiveParade]
-other = "Festive parade 🗺️"
+other = "Festive parade"
 
 [quiz]
 other = "Quiz"

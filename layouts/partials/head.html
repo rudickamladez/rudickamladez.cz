@@ -5,6 +5,8 @@
         <meta name="description" content="{{ i18n "homeDescription" }}">
     {{- else if .Description }}
         <meta name="description" content="{{ .Description }}">
+    {{- else if .Summary }}
+        <meta name="description" content="{{ .Summary | plainify | truncate 160 }}">
     {{- end }}
 
     {{ template "_internal/google_analytics.html" . }}
@@ -13,12 +15,18 @@
         {{- if .IsHome }}
             {{ .Site.Title }}
         {{- else }}
-            {{ .Title }} &middot; {{ .Site.Title }}
+            {{ .Title }} &ndash; {{ .Site.Title }}
         {{- end }}
     </title>
 
-    {{ $style := resources.Get "css/style.scss" | toCSS }}
-    {{ $style = $style | minify | fingerprint }}
-    <link rel="stylesheet" href="{{ $style.RelPermalink }}">
-    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    {{ $style := resources.Get "css/style.scss" | css.Sass | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#111111">
 </head>

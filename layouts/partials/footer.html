@@ -1,3 +1,42 @@
-<footer class="o-footer">
-    &#169; Copyright {{ dateFormat "2006" now }} Rudická mládež, z.s.
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-col">
+                <h2 class="footer-heading">{{ i18n "footerContactHeading" }}</h2>
+                <ul class="footer-list">
+                    <li><a href="mailto:info@rudickamladez.cz">info@rudickamladez.cz</a></li>
+                    <li>{{ i18n "footerAddress" }}</li>
+                    <li>{{ i18n "footerIdLabel" }}: 07834047</li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-heading">{{ i18n "footerNavHeading" }}</h2>
+                <ul class="footer-list">
+                    {{- range .Site.Menus.main -}}
+                    <li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>
+                    {{- end -}}
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h2 class="footer-heading">{{ i18n "footerFollowHeading" }}</h2>
+                <ul class="footer-list">
+                    <li><a href="https://www.facebook.com/rudickamladez.cz/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/rudickamladez.cz/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://github.com/rudickamladez" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-wordmark">
+            <span class="footer-wordmark__text">Rudická mládež</span>
+            <img class="footer-wordmark__ornament" src="/images/ornaments/flower-tall.svg" alt="" width="76" height="108" loading="lazy" aria-hidden="true">
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; {{ dateFormat "2006" now }} {{ i18n "footerCopyright" }}</p>
+            <p class="footer-bottom__place">Rudice &middot; Moravský kras</p>
+        </div>
+    </div>
 </footer>
