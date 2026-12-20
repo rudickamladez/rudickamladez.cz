@@ -2,16 +2,16 @@
 other = "Rudická mládež"
 
 [homeEyebrow]
-other = "Spolek v Rudici · Moravský kras"
+other = "Spolek v Rudici · Moravský kras"
 
 [homeDescription]
-other = "Spolek občanů pečující o lidové tradice, kulturu a sousedský život v Rudici."
+other = "Spolek občanů pečující o lidové tradice, kulturu a sousedský život v Rudici."
 
 [heroCtaPrimary]
-other = "Z našeho blogu"
+other = "Z našeho blogu"
 
 [heroCtaSecondary]
-other = "O spolku"
+other = "O spolku"
 
 [skipToContent]
 other = "Přeskočit na obsah"
@@ -35,25 +35,25 @@ other = "Co děláme"
 other = "Nejsou to jen hody"
 
 [activitiesLead]
-other = "Celý rok připravujeme v Rudici kulturní, rodinné i tradiční akce – od letního kina přes Pohádkový les až po krojované Antonínské hody."
+other = "Celý rok připravujeme v Rudici kulturní, rodinné i tradiční akce – od krojovaných Antonínských hod přes Pohádkový les až po plesy a mejdany."
 
 [actCinemaTag]
-other = "Letní promítání"
+other = "Poděkování"
 
 [actCinemaTitle]
 other = "Rudické kino"
 
 [actCinemaDesc]
-other = "Filmové večery pod širým nebem v Sadu pod Lipou – s občerstvením a sousedskou atmosférou."
+other = "Děkujeme všem, kdo nás na letním kině podporovali. Bohužel v roce 2027 v promítání nepokračujeme, protože na ně naši členové nemají dost času."
 
 [actForestTag]
-other = "Pro rodiny s dětmi"
+other = "Pro rodiny s dětmi"
 
 [actForestTitle]
 other = "Pohádkový les"
 
 [actForestDesc]
-other = "Putování rudickými lesy plné pohádkových bytostí a radosti pro malé i velké návštěvníky."
+other = "Putování rudickými lesy plné pohádkových bytostí a radosti pro malé i velké návštěvníky."
 
 [actForestCta]
 other = "Web Pohádkového lesa"
@@ -65,31 +65,31 @@ other = "Krojovaná tradice"
 other = "Antonínské hody"
 
 [actHodyDesc]
-other = "Červnové hody v lidových krojích s průvodem obcí, dechovou hudbou a večerní zábavou."
+other = "Červnové hody v lidových krojích s průvodem obcí, dechovou hudbou a večerní zábavou."
 
 [actBallsTag]
-other = "Hudba a tanec"
+other = "Hudba a tanec"
 
 [actBallsTitle]
-other = "Plesy a mejdany"
+other = "Plesy a mejdany"
 
 [actBallsDesc]
-other = "Společenské plesy a maškarní mejdany, kde se potkávají všechny generace."
+other = "Společenské plesy a maškarní mejdany, kde se potkávají všechny generace."
 
 [actQuizTag]
 other = "Komunita"
 
 [actQuizTitle]
-other = "Kvízy a obecní akce"
+other = "Kvízy a obecní akce"
 
 [actQuizDesc]
-other = "Kvízové večery a pomoc při obecních akcích – pravidelně například vystupujeme na Josefském koštování."
+other = "Kvízové večery a pomoc při obecních akcích – pravidelně například vystupujeme na Josefském koštování."
 
 [latestEyebrow]
-other = "Z našeho blogu"
+other = "Z našeho blogu"
 
 [latestTitle]
-other = "Aktuální dění a pozvánky"
+other = "Aktuální dění a pozvánky"
 
 [latestAllLink]
 other = "Všechny články"
@@ -109,7 +109,7 @@ other = "Zpět na blog"
 other = "Blog"
 
 [blogLead]
-other = "Pozvánky na chystané akce, reportáže a novinky z našeho spolku."
+other = "Pozvánky na chystané akce, reportáže a novinky z našeho spolku."
 
 [footerContactHeading]
 other = "Kontakt"
@@ -127,7 +127,7 @@ other = "Rudice 7, 679 06 Rudice"
 other = "IČ"
 
 [footerCopyright]
-other = "Rudická mládež, z. s."
+other = "Rudická mládež, z. s."
 
 [festiveParade]
 other = "Hodový průvod"

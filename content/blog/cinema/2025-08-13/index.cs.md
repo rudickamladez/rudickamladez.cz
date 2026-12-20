@@ -5,7 +5,7 @@ publishDate: 2025-07-16T20:00:00+02:00
 ---
 
 Srdečně vás zveme na naši letošní třetí projekci, která opět proběhne v&nbsp;krásném prostředí [Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6).
-Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
+Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
 Tentokrát jsme pro vás připravili film Džob. 👷🏻‍♂️👔🧰
 
 <!--more-->
@@ -13,11 +13,11 @@ Tentokrát jsme pro vás připravili film Džob. 👷🏻‍♂️👔🧰
 Vstupné dobrovolné. 🎟 📽 \
 Datum: 13.&nbsp;8.&nbsp;2025 📅
 
-Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
+Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
 
 Vlastní židle vítány, avšak budou nachystány obecní pivní sety. 🪑
 
-## O filmu 🎞
+## O filmu 🎞
 
 Kamarádi Petr a&nbsp;Michal se spolu znají už od gymplu, jejich průšvihy jsou minulostí.
 Školní léta jsou pryč a&nbsp;oba se snaží chovat zodpovědně.

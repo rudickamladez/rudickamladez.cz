@@ -5,7 +5,7 @@ publishDate: 2025-06-13T20:00:00+02:00
 ---
 
 Srdečně vás zveme na naši letošní druhou projekci, která opět proběhne v&nbsp;krásném prostředí [Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6).
-Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
+Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
 Tentokrát jsme pro vás připravili film *Moře na dvoře*. 🌊🏠🎻
 
 <!--more-->
@@ -13,11 +13,11 @@ Tentokrát jsme pro vás připravili film *Moře na dvoře*. 🌊🏠🎻
 Vstupné dobrovolné. 🎟 📽 \
 Datum: 25.&nbsp;6.&nbsp;2025 📅
 
-Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
+Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
 
 Vlastní židle vítány, avšak budou nachystány obecní pivní sety. 🪑
 
-## O filmu 🎞
+## O filmu 🎞
 
 Sympatický Josef ([Ondřej Vetchý](https://www.csfd.cz/tvurce/1464-ondrej-vetchy/)) je úspěšný mistr houslař.
 Těší ho, že jím vyrobené nástroje přinášejí radost lidem po celém světě.
@@ -27,7 +27,7 @@ Nemá manželku ani děti, jen fenku Pampelišku, která ho doprovází na každ
 Josef tajně miluje krásnou sousedku Anežku ([Linda Rybová](https://www.csfd.cz/tvurce/1299-linda-rybova/)) a&nbsp;těší se na středeční šachové partie s&nbsp;nejlepším kamarádem Václavem ([Jiří Langmajer](https://www.csfd.cz/tvurce/1528-jiri-langmajer/)), charismatickým ladičem pian, který dokáže skvěle naladit i&nbsp;většinu pianistek.
 Přestože Josef vyrobil už řadu mistrovských nástrojů, ví, že jeho houslařské umění stále není na vrcholu.
 Zatím váhá sáhnout po tom nejlepším dřevě, které v&nbsp;dílně pečlivě opatruje.
-Má přece před sebou tolik času – na mistrovské housle i&nbsp;na seznámení s&nbsp;Anežkou.
+Má přece před sebou tolik času – na mistrovské housle i&nbsp;na seznámení s&nbsp;Anežkou.
 Ale život se změní během okamžiku.
 Z&nbsp;moře času se najednou může stát pouhá louže.
 Josef si s&nbsp;pomocí přátel začíná plnit všechny sny, které už nechce odkládat.

@@ -5,7 +5,7 @@ publishDate: 2025-06-25T20:00:00+02:00
 ---
 
 Srdečně vás zveme na naši letošní druhou projekci, která opět proběhne v&nbsp;krásném prostředí [Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6).
-Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
+Nebojte v případě lijáku, promítáme v&nbsp;[dělňáku](https://maps.app.goo.gl/fRbT5FhzffHoAYcj7)!
 Tentokrát jsme pro vás připravili film *Jak se nám to mohlo stát!?*. 🤔⁉️
 
 <!--more-->
@@ -13,11 +13,11 @@ Tentokrát jsme pro vás připravili film *Jak se nám to mohlo stát!?*. 🤔�
 Vstupné dobrovolné. 🎟 📽 \
 Datum: 16.&nbsp;7.&nbsp;2025 📅
 
-Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
+Abychom vám večer ještě více zpříjemnili, je pro vás zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
 
 Vlastní židle vítány, avšak budou nachystány obecní pivní sety. 🪑
 
-## O filmu 🎞
+## O filmu 🎞
 
 Cimburk-Kolovratníkovi, početná aristokratická rodina, se při ohlášené svatbě svých dětí setkávají s&nbsp;mnohem skromnější rodinou Novákových.
 Budoucí nevěsta a&nbsp;ženich při té příležitosti nabídnou svým rodičům testy DNA, které odhalí jejich skutečný původ.

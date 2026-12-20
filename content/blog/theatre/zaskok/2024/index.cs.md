@@ -1,5 +1,5 @@
 ---
-title: Hrajeme divadlo – Záskok Derniéra
+title: Hrajeme divadlo – Záskok Derniéra
 author: Marek Musil
 publishDate: 2024-01-12T01:14:00+01:00
 
@@ -19,6 +19,6 @@ Diváky čeká nejen skvělý příběh a&nbsp;výborné herecké výkony, ale t
 
 Těšíme se na&nbsp;Vás a&nbsp;věříme, že&nbsp;si&nbsp;společně užijeme nezapomenutelný večer plný smíchu, radosti a&nbsp;skvělého divadla!
 
-Srdečně zve Rudická&nbsp;mládež,&nbsp;z.s.
+Srdečně zve Rudická&nbsp;mládež,&nbsp;z. s.
 
 ![Plakát](images/poster.png)

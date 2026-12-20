@@ -8,4 +8,4 @@ Toto je **první článek** na našem blogu našich nových stránek.
 
 <!--more-->
 
-Věříme, že se vám nové stránky líbí a přečtete si náš blog od začátku až do konce. Předem děkujeme všem čtenářům, že jste s námi. Vážíme si toho.
+Věříme, že se vám nové stránky líbí a přečtete si náš blog od začátku až do konce. Předem děkujeme všem čtenářům, že jste s námi. Vážíme si toho.

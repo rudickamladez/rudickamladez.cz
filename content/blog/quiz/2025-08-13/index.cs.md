@@ -8,7 +8,7 @@ Přijďte si užít letní podvečer plný zábavy nejen s&nbsp;filmem, ale i&nb
 
 <!--more-->
 
-Ještě než na plátně poběží film **Džob**, připravili jsme pro vás **první Rudický kvíz** – týmovou vědomostní hru.
+Ještě než na plátně poběží film **Džob**, připravili jsme pro vás **první Rudický kvíz** – týmovou vědomostní hru.
 Kvíz proběhne v&nbsp;pohodové atmosféře v&nbsp;[Sadu pod Lipou](https://maps.app.goo.gl/PkK9S2EBhhUzFXkR6) a&nbsp;je ideální příležitostí otestovat si své znalosti z&nbsp;různých oblastí a&nbsp;u&nbsp;toho se pobavit s&nbsp;přáteli.
 
 🕒 **Začínáme v&nbsp;19:00**  
@@ -26,6 +26,6 @@ Po&nbsp;skončení kvízu nás čeká letní projekce filmu **Džob**, o&nbsp;kt
 
 Občerstvení bude zajištěno, obecní pivní sety připraveny! 🍺🪑
 
-Těšíme se na vás – přijďte si užít podvečer naplno!
+Těšíme se na vás – přijďte si užít podvečer naplno!
 
 ![Plakát](images/poster.jpg)

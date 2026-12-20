@@ -1,11 +1,11 @@
 ---
-title: O nás
+title: O nás
 ---
 
 Jsme sdružení občanů, kteří se zajímají o&nbsp;lidové tradice obce Rudice, okolní přírodu, kulturu a&nbsp;místní zvyky.
-Mimo jiné pořádáme Společenské plesy, Antonínské hody, [Pohádkové lesy](https://pohles.rudickamladez.cz) a&nbsp;Rudická kina.
+Mimo jiné pořádáme společenské plesy, Antonínské hody, [Pohádkové lesy](https://pohles.rudickamladez.cz) a&nbsp;do&nbsp;roku&nbsp;2026 také Rudická kina.
 
-## Vedení a organizace
+## Vedení a organizace
 
 Nejvyšším orgánem spolku je Členská schůze.
 Statutárním orgánem je Předseda spolku, kterému pomáhá jmenovaný místopředseda.

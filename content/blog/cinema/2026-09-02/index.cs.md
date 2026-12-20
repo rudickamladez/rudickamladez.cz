@@ -17,9 +17,9 @@ Začátek projekce: 20:30
 
 Před filmem promítneme občasník. 🎞
 
-Abychom vám večer ještě více zpříjemnili, je zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
+Abychom vám večer ještě více zpříjemnili, je zajištěno občerstvení – těšit se můžete na něco dobrého k&nbsp;snědku i&nbsp;pití. 🍿🍻
 
-## O filmu 🎞
+## O filmu 🎞
 
 Čtyři otcové se setkají v&nbsp;tělocvičně střední školy poté, co se při lyžařském výcviku u&nbsp;jejich synů najde sáček s&nbsp;podezřelým bílým práškem. Každý je přesvědčený, že právě jeho dítě je nevinné.
 
