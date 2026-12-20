@@ -670,11 +670,17 @@ a {
     height: 52px;
     opacity: 0.92;
     pointer-events: none;
+}
 
-    &--icon {
-        width: 56px;
-        height: 56px;
-    }
+.bento-card__emoji {
+    position: absolute;
+    right: 1.25rem;
+    bottom: 1rem;
+    font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+    font-size: 2.75rem;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
 }
 
 // ============================================================================
