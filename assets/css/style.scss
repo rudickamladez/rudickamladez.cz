@@ -450,6 +450,29 @@ a {
             border-color: rgba(255, 255, 255, 0.6);
         }
     }
+
+    &--dark {
+        background-color: var(--ink);
+        color: var(--surface);
+        border-color: var(--ink);
+
+        &:hover {
+            background-color: #262626;
+            border-color: #262626;
+        }
+    }
+
+    &--outline {
+        background-color: transparent;
+        color: var(--ink);
+        border-color: var(--border-strong);
+
+        &:hover {
+            background-color: var(--ink);
+            color: var(--surface);
+            border-color: var(--ink);
+        }
+    }
 }
 
 // ============================================================================
@@ -832,6 +855,36 @@ a {
 }
 
 // ============================================================================
+// Join Us Section
+// ============================================================================
+
+.join {
+    padding-top: 0;
+}
+
+.join-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(1.75rem, 4vw, 3rem);
+    padding: clamp(2rem, 4.5vw, 3.25rem);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+}
+
+.join-card__content {
+    max-width: 38rem;
+}
+
+.join-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    flex-shrink: 0;
+}
+
+// ============================================================================
 // Inner Pages & Article Single
 // ============================================================================
 
@@ -1163,6 +1216,19 @@ a {
     .footer-top {
         grid-template-columns: 1fr;
         gap: 1.75rem;
+    }
+
+    .join-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .join-card__actions {
+        width: 100%;
+
+        .btn {
+            flex: 1 1 auto;
+        }
     }
 }
 

@@ -94,6 +94,21 @@ other = "Aktuální dění a pozvánky"
 [latestAllLink]
 other = "Všechny články"
 
+[joinEyebrow]
+other = "Přidat se"
+
+[joinTitle]
+other = "Přidejte se k nám"
+
+[joinDesc]
+other = "Nejlepší je se s někým z nás jednoduše domluvit – napište nám na Instagram, pošlete e-mail, nebo se zastavte na nácvik před hody."
+
+[joinInstagram]
+other = "Napsat na Instagram"
+
+[joinEmail]
+other = "Poslat e-mail"
+
 [readingTime]
 one = "1 minuta čtení"
 few = "{{ .Count }} minuty čtení"

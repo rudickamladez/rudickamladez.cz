@@ -94,6 +94,21 @@ other = "Latest news & invitations"
 [latestAllLink]
 other = "All articles"
 
+[joinEyebrow]
+other = "Join us"
+
+[joinTitle]
+other = "Want to join us?"
+
+[joinDesc]
+other = "The easiest way is simply to get in touch with one of us – message us on Instagram, send us an e-mail, or stop by a rehearsal before the feast."
+
+[joinInstagram]
+other = "Message on Instagram"
+
+[joinEmail]
+other = "Send an e-mail"
+
 [wordCount]
 other = "This article has {{ .WordCount }} words."
 
